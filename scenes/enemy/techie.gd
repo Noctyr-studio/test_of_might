@@ -29,12 +29,12 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 		tnt.pos=$shooting_point.global_position
 		tnt.rota= global_rotation
 		get_parent().add_child(tnt)
-		world.hp -= attack_damage
+		player.hp -= attack_damage
 		#print(world.hp)
-		HP_label.text = "HP: " +str(world.hp)
+		HP_label.text = "HP: " +str(player.hp)
 	
 		
-		if world.hp <= 0:
+		if player.hp <= 0:
 			player.on_death()	
 		elif is_attack:
 			attack()

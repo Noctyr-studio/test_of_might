@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cmjpwpkbbf20o"]
 
 [ext_resource type="Script" uid="uid://b8r8ryfxlorh1" path="res://UI/startMenu.gd" id="1_bo5hi"]
-[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://art/UI/Banners/Carved_9Slides.png" id="2_8gori"]
+[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://old/UI/PANEL.png" id="2_8gori"]
 [ext_resource type="AudioStream" uid="uid://gvxbpaccrdmi" path="res://sound/Music/Goblins_Den__Regular_.mp3" id="3_8gori"]
-[ext_resource type="Texture2D" uid="uid://4uaoteuw51uc" path="res://art/UI/Ribbons/Ribbon_Blue_Connection_Up_Pressed.png" id="4_airwe"]
-[ext_resource type="Texture2D" uid="uid://c2mk7abve4gru" path="res://art/UI/Ribbons/Ribbon_Red_Connection_Left.png" id="5_cyaua"]
-[ext_resource type="Texture2D" uid="uid://bju43nffmex5" path="res://art/UI/Pointers/01.png" id="6_34yav"]
+[ext_resource type="Texture2D" uid="uid://4uaoteuw51uc" path="res://old/UI/HP_REG.png" id="4_airwe"]
+[ext_resource type="Texture2D" uid="uid://c2mk7abve4gru" path="res://old/UI/HP.png" id="5_cyaua"]
+[ext_resource type="Texture2D" uid="uid://bju43nffmex5" path="res://old/UI/ATK.png" id="6_34yav"]
 
 [node name="LevelUpMenu" type="CanvasLayer" unique_id=1468719218]
 script = ExtResource("1_bo5hi")

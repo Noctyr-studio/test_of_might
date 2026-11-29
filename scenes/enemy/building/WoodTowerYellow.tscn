@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d4baxbfb7rfxk"]
 
-[ext_resource type="Script" uid="uid://3wm0h7mxf0rs" path="res://scenes/enemy/building/tower.gd" id="1_furai"]
-[ext_resource type="Texture2D" uid="uid://csq3xd5umanp6" path="res://art/Factions/Goblins/Buildings/Wood_Tower/Wood_Tower_Yellow.png" id="2_qwbv4"]
+[ext_resource type="Script" uid="uid://dpwmad1mso601" path="res://scenes/entity.gd" id="1_furai"]
+[ext_resource type="Texture2D" uid="uid://csq3xd5umanp6" path="res://old/building/Wood_Tower_Yellow.png" id="2_qwbv4"]
 [ext_resource type="PackedScene" uid="uid://dq16uubywrowm" path="res://UI/Health_Bar/Health_Bar.tscn" id="3_mem7k"]
 [ext_resource type="Script" uid="uid://d1lpmbn2iem23" path="res://UI/Health_Bar/health_bar.gd" id="4_of7lu"]
 
@@ -64,10 +64,9 @@ shape = SubResource("RectangleShape2D_cutwm")
 
 [node name="Components" type="Node" parent="." unique_id=238388923]
 
-[node name="HealthComponent" parent="Components" unique_id=83380868 node_paths=PackedStringArray("progress_bar") instance=ExtResource("3_mem7k")]
+[node name="HealthComponent" parent="Components" unique_id=83380868 instance=ExtResource("3_mem7k")]
 position = Vector2(0, -96)
 script = ExtResource("4_of7lu")
-progress_bar = NodePath("../../ProgressBar")
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=436827383]
 visible = false
@@ -80,3 +79,4 @@ offset_bottom = -141.0
 scale = Vector2(1.37649, 0.543279)
 theme_override_styles/background = SubResource("StyleBoxFlat_6dv47")
 theme_override_styles/fill = SubResource("StyleBoxFlat_6pmem")
+show_percentage = false

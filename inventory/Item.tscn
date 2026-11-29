@@ -1,17 +1,17 @@
-[gd_scene load_steps=4 format=3 uid="uid://b51sr2s6f2ddl"]
+[gd_scene format=3 uid="uid://b51sr2s6f2ddl"]
 
 [ext_resource type="Script" uid="uid://d2q4b6dc3dker" path="res://inventory/item.gd" id="1_s5qnr"]
-[ext_resource type="Texture2D" uid="uid://clr2337pnk36m" path="res://art/Deco/02.png" id="2_4i3uu"]
+[ext_resource type="Texture2D" uid="uid://cf8f5subf3idu" path="res://old/items/MUSHROOM.png" id="2_ai8du"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_uni40"]
 
-[node name="Item" type="Area2D"]
+[node name="Item" type="Area2D" unique_id=1499470477]
 script = ExtResource("1_s5qnr")
 type = 1
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-texture = ExtResource("2_4i3uu")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=761142157]
+texture = ExtResource("2_ai8du")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=851843215]
 position = Vector2(2, 3)
 shape = SubResource("CircleShape2D_uni40")

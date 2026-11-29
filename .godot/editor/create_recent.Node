@@ -1,2 +1,5 @@
-NavigationLink2D
 NavigationObstacle2D
+AnimatedSprite2D
+Sprite2D
+CharacterBody2D
+Node2D

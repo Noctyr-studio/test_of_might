@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://yb71r62ykcia"]
 
-[ext_resource type="Script" uid="uid://cgoupgds1d4vi" path="res://scenes/ally/building/house.gd" id="1_e8omn"]
-[ext_resource type="Texture2D" uid="uid://cf4755sjeepro" path="res://art/Factions/Knights/Buildings/House/House_Blue.png" id="2_cvppa"]
+[ext_resource type="Script" uid="uid://dpwmad1mso601" path="res://scenes/entity.gd" id="1_j4kau"]
+[ext_resource type="Texture2D" uid="uid://cf4755sjeepro" path="res://old/building/House_Blue.png" id="2_cvppa"]
 [ext_resource type="PackedScene" uid="uid://dq16uubywrowm" path="res://UI/Health_Bar/Health_Bar.tscn" id="3_6h4bn"]
 [ext_resource type="Script" uid="uid://d1lpmbn2iem23" path="res://UI/Health_Bar/health_bar.gd" id="4_f7ld6"]
 
@@ -14,7 +14,7 @@ size = Vector2(121.75, 132)
 bg_color = Color(0.858579, 0, 0.166135, 1)
 
 [node name="House_Blue" type="CharacterBody2D" unique_id=1888397107]
-script = ExtResource("1_e8omn")
+script = ExtResource("1_j4kau")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1222518686]
 y_sort_enabled = true

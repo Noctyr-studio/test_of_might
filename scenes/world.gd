@@ -13,16 +13,9 @@ const ARCHER = preload("uid://0g50ua6nypjf")
 @onready var game_score: CanvasLayer = $GameScore
 
 ## variables del jugador ##
-var hp : int
-var hpMax : int
-var hpDmg : int
-var hpReg : int
-
-var lvl : int
 
 
-var gold
-var exp
+
 var wave : int
 var min: int = 10
 var sec: int = 0
@@ -55,7 +48,7 @@ var hp_enemy_display = round(health_multiplier * 100)
 
 
 func _ready() -> void:
-
+	
 	new_game()
 	$GameScore/Button.pressed.connect(new_game)
 	get_tree().paused = true
@@ -67,18 +60,18 @@ func new_game():
 	level_up_menu.show()
 	player.sprite_animation.play("idle_L&R")
 	get_tree().call_group("items", "queue_free") 
-	hpMax = 100
-	hp = 100
-	hpReg = 0
-	exp = 0
-	lvl = 1
+	player.hpMax = 100
+	player.hp = 100
+	player.hpReg = 0
+	player.exp = 0
+	player.lvl = 1
 	health_multiplier = 1.0
 	damage_multiplier = 1.0
-	gold = 0
+	player.gold = 0
 	wave = 1
 	player.attack_damage = 100
 	difficulty = 6.0
-	min = 8
+	min = 5
 	sec = 0
 	wave_cc = 10
 	player.reset()
@@ -131,10 +124,10 @@ func _physics_process(_delta: float) -> void:
 	
 	
 			
-	hpDmg = (hpMax - hp) 
-	$HUD/HP_Label.text = "HP: " + str(hp) + "/" + str(hpMax)
-	$HUD/Exp_Label.text = "EXP : " + str(exp)
-	$HUD/Lvl_Label.text = "Level : " + str(lvl)
+	player.hpDmg = (player.hpMax - player.hp) 
+	$HUD/HP_Label.text = "HP: " + str(player.hp) + "/" + str(player.hpMax)
+	$HUD/Exp_Label.text = "EXP : " + str(player.exp)
+	$HUD/Lvl_Label.text = "Level : " + str(player.lvl)
 	$HUD/ATK_Label.text = "ATK: " + str(player.attack_damage)
 	$HUD/enemy_HP.text = "Enemy HP: " + str(hp_enemy_display)
 	$HUD/enemy_HP.text = "Enemy HP: x%.2f" % health_multiplier
@@ -160,10 +153,10 @@ func _on_wave_cooldown_timeout() -> void:
 func reset():
 	max_enemies = int(difficulty)
 	get_tree().call_group("enemies", "queue_free")
-	$HUD/HP_Label.text = "HP: " + str(hp)
+	$HUD/HP_Label.text = "HP: " + str(player.hp)
 
 	$HUD/Exp_Label.text = "EXP : " + str(exp)
-	$HUD/Lvl_Label.text = "Level : " + str(lvl)
+	$HUD/Lvl_Label.text = "Level : " + str(player.lvl)
 	
 	$HUD/wave_Label.text = "Wave: " + str(wave)
 	$HUD/enemies_Label.text = "Enemies: " + str(max_enemies)

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dlakspr6opa3o"]
 
-[ext_resource type="Script" uid="uid://cgoupgds1d4vi" path="res://scenes/ally/building/house.gd" id="1_jl5hl"]
-[ext_resource type="Texture2D" uid="uid://cbwdjmluq7opc" path="res://art/Factions/Knights/Buildings/House/House_Purple.png" id="2_uwr8g"]
+[ext_resource type="Script" uid="uid://dpwmad1mso601" path="res://scenes/entity.gd" id="1_jl5hl"]
+[ext_resource type="Texture2D" uid="uid://cbwdjmluq7opc" path="res://old/building/House_Purple.png" id="2_uwr8g"]
 [ext_resource type="PackedScene" uid="uid://dq16uubywrowm" path="res://UI/Health_Bar/Health_Bar.tscn" id="3_tdx88"]
 [ext_resource type="Script" uid="uid://d1lpmbn2iem23" path="res://UI/Health_Bar/health_bar.gd" id="4_00bu3"]
 

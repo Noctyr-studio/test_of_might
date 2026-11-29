@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://dgd1drxf3khs5"]
 
-[ext_resource type="Script" uid="uid://die4ogruapa6k" path="res://scenes/shop/dialog.gd" id="1_gxqm6"]
-[ext_resource type="Texture2D" uid="uid://ca5luf4ctodsi" path="res://art/UI/Buttons/Button_Hover_3Slides.png" id="2_5w7iy"]
-[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://art/UI/Banners/Carved_9Slides.png" id="2_ox71m"]
-[ext_resource type="Texture2D" uid="uid://cpmni5sum80ks" path="res://art/UI/Buttons/Button_Disable_3Slides.png" id="6_xbx8d"]
-[ext_resource type="Texture2D" uid="uid://nhuspb4j46tc" path="res://art/UI/Buttons/Button_Blue_3Slides.png" id="8_u330x"]
-[ext_resource type="Texture2D" uid="uid://dgii26q667qtf" path="res://art/UI/Buttons/Button_Blue_3Slides_Pressed.png" id="9_ku0ep"]
+[ext_resource type="Script" uid="uid://die4ogruapa6k" path="res://scenes/neutral/dialog.gd" id="1_gxqm6"]
+[ext_resource type="Texture2D" uid="uid://ca5luf4ctodsi" path="res://old/UI/SPEAK.png" id="2_5w7iy"]
+[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://old/UI/PANEL.png" id="2_ox71m"]
+[ext_resource type="Texture2D" uid="uid://cpmni5sum80ks" path="res://old/UI/SPEAK_PRESSED.png" id="6_xbx8d"]
+[ext_resource type="Texture2D" uid="uid://nhuspb4j46tc" path="res://old/UI/CLOSE.png" id="8_u330x"]
+[ext_resource type="Texture2D" uid="uid://dgii26q667qtf" path="res://old/UI/CLOSE_PRESSED.png" id="9_ku0ep"]
 
 [node name="Dialog" type="CanvasLayer" unique_id=17838461]
 process_mode = 3
@@ -67,7 +67,7 @@ offset_right = 138.0
 offset_bottom = 53.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 25
-text = "TRADE"
+text = "SPEAK"
 
 [node name="CLOSE" type="TextureButton" parent="ReferenceRect/TextureRect" unique_id=572438934]
 layout_mode = 0

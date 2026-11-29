@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bflrrr4ouvpaa"]
 
-[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://art/UI/Banners/Carved_9Slides.png" id="1_kjexa"]
-[ext_resource type="Texture2D" uid="uid://ca5luf4ctodsi" path="res://art/UI/Buttons/Button_Hover_3Slides.png" id="2_3pwoa"]
-[ext_resource type="Texture2D" uid="uid://cpmni5sum80ks" path="res://art/UI/Buttons/Button_Disable_3Slides.png" id="3_dy830"]
+[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://old/UI/PANEL.png" id="1_kjexa"]
+[ext_resource type="Texture2D" uid="uid://ca5luf4ctodsi" path="res://old/UI/SPEAK.png" id="2_3pwoa"]
+[ext_resource type="Texture2D" uid="uid://cpmni5sum80ks" path="res://old/UI/SPEAK_PRESSED.png" id="3_dy830"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vjbsa"]
 texture = ExtResource("1_kjexa")

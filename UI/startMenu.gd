@@ -11,12 +11,12 @@ func _ready() -> void:
 	visible = true
 
 func _on_hp_reg_button_pressed() -> void:
-	world.hpReg += 1
+	player.hpReg += 1
 	_start_game()
 
 func _on_hp_button_pressed() -> void:
-	world.hp += 50
-	world.hpMax += 50
+	player.hp += 50
+	player.hpMax += 50
 	_start_game()
 
 func _on_atk_button_pressed() -> void:

@@ -3,6 +3,7 @@ extends Area2D
 @onready var pick_up: AudioStreamPlayer = $"../AudioStreamPlayerPickUp"
 @onready var use: AudioStreamPlayer = $"../AudioStreamPlayerUse"
 @onready var world = get_node("/root/World")
+@onready var player = get_node("/root/World/Player")
 
 signal item_added(item:Item, quantity:int)
 signal item_consumed(item_type:Item.ItemType, quantity_left:int)
@@ -12,7 +13,7 @@ func _on_area_entered(area: Area2D) -> void:
 	if area is Item:
 		#add_item_to_inventory(area)
 		pick_up.play()
-		world.gold += 10
+		player.gold += 10
 		area.collect_item()	
 
 func add_item_to_inventory(item: Item):

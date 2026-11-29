@@ -1,7 +1,7 @@
-[gd_scene load_steps=13 format=3 uid="uid://bw2ni0mqgj8i3"]
+[gd_scene format=3 uid="uid://bw2ni0mqgj8i3"]
 
-[ext_resource type="Script" uid="uid://cgoupgds1d4vi" path="res://scenes/ally/building/house.gd" id="1_7qi3u"]
-[ext_resource type="Texture2D" uid="uid://d33j485qary4i" path="res://art/Factions/Goblins/Buildings/Wood_Tower/Wood_Tower_Red.png" id="2_vxsr4"]
+[ext_resource type="Script" uid="uid://dpwmad1mso601" path="res://scenes/entity.gd" id="1_vxsr4"]
+[ext_resource type="Texture2D" uid="uid://d33j485qary4i" path="res://old/building/Wood_Tower_Red.png" id="2_vxsr4"]
 [ext_resource type="PackedScene" uid="uid://dq16uubywrowm" path="res://UI/Health_Bar/Health_Bar.tscn" id="3_fmtly"]
 [ext_resource type="Script" uid="uid://d1lpmbn2iem23" path="res://UI/Health_Bar/health_bar.gd" id="4_f2w50"]
 
@@ -36,7 +36,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_kn1cs")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -49,28 +49,26 @@ size = Vector2(121.75, 89)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6pmem"]
 bg_color = Color(0.858579, 0, 0.166135, 1)
 
-[node name="WoodTower" type="CharacterBody2D"]
-script = ExtResource("1_7qi3u")
+[node name="WoodTower" type="CharacterBody2D" unique_id=900624307]
+script = ExtResource("1_vxsr4")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=170773402]
 sprite_frames = SubResource("SpriteFrames_ih7d6")
 autoplay = "default"
 frame_progress = 0.534662
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1499568265]
 position = Vector2(-0.500008, 12)
 rotation = 1.5708
 shape = SubResource("RectangleShape2D_cutwm")
 
-[node name="Components" type="Node" parent="."]
+[node name="Components" type="Node" parent="." unique_id=828833418]
 
-[node name="HealthComponent" parent="Components" node_paths=PackedStringArray("progress_bar") instance=ExtResource("3_fmtly")]
+[node name="HealthComponent" parent="Components" unique_id=1511703981 instance=ExtResource("3_fmtly")]
 position = Vector2(0, -96)
 script = ExtResource("4_f2w50")
-progress_bar = NodePath("../../ProgressBar")
-current_health = 100
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=4983606]
 visible = false
 z_index = 90
 y_sort_enabled = true
@@ -81,3 +79,4 @@ offset_bottom = -141.0
 scale = Vector2(1.37649, 0.543279)
 theme_override_styles/background = SubResource("StyleBoxFlat_6dv47")
 theme_override_styles/fill = SubResource("StyleBoxFlat_6pmem")
+show_percentage = false

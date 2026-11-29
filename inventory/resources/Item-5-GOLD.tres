@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://cy60bwohqi8w8"]
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://cy60bwohqi8w8"]
 
 [ext_resource type="Script" uid="uid://crpeh2fvjkgks" path="res://inventory/resources/data/DATA_ITEM.gd" id="1_405ui"]
-[ext_resource type="Texture2D" uid="uid://cp7oapq7yws3d" path="res://art/Deco/G_Idle 64 X 64.png" id="2_b6c3r"]
+[ext_resource type="Texture2D" uid="uid://cp7oapq7yws3d" path="res://old/items/GOLD.png" id="2_b6c3r"]
 
 [resource]
 script = ExtResource("1_405ui")

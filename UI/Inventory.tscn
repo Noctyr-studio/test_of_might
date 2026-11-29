@@ -1,7 +1,7 @@
-[gd_scene load_steps=3 format=3 uid="uid://c75hdclwaw0pl"]
+[gd_scene format=3 uid="uid://c75hdclwaw0pl"]
 
 [ext_resource type="Script" uid="uid://1kc3agbiw7da" path="res://inventory/inventory_ui.gd" id="1_efu02"]
-[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://art/UI/Banners/Carved_9Slides.png" id="2_2tckp"]
+[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://old/UI/PANEL.png" id="2_2tckp"]
 
 [node name="Inventory" type="CanvasLayer"]
 

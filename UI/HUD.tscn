@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://cpyutp7s05mx2"]
 
 [ext_resource type="Script" uid="uid://eyakmw30gmhj" path="res://UI/hud.gd" id="1_md4fy"]
-[ext_resource type="Texture2D" uid="uid://ccdwq7ffq2ala" path="res://assets/OLD/Carved_9Slides.png" id="2_7i7fj"]
-[ext_resource type="Texture2D" uid="uid://bx2yklbf3thbk" path="res://assets/OLD/Ribbon_Red_Connection_Right.png" id="3_rbci0"]
-[ext_resource type="Texture2D" uid="uid://dej4qg15iq32o" path="res://assets/OLD/01.png" id="4_am7sw"]
-[ext_resource type="Texture2D" uid="uid://collkt4yr55xk" path="res://assets/OLD/G_Idle 64 X 64.png" id="5_ixkb2"]
-[ext_resource type="Texture2D" uid="uid://dt2tgyxnqqaf5" path="res://assets/OLD/Ribbon_Yellow_Connection_Left.png" id="6_mms7u"]
-[ext_resource type="Texture2D" uid="uid://behu3vx6cum7r" path="res://assets/OLD/16.png" id="7_281ki"]
-[ext_resource type="Texture2D" uid="uid://bs88mpk2abi1r" path="res://assets/OLD/18.png" id="8_w37wn"]
-[ext_resource type="Texture2D" uid="uid://bjmd1s2hs3v8s" path="res://art/UI/Pointers/02.png" id="9_rbci0"]
+[ext_resource type="Texture2D" uid="uid://d010jcospqex4" path="res://old/UI/PANEL.png" id="2_7i7fj"]
+[ext_resource type="Texture2D" uid="uid://c2mk7abve4gru" path="res://old/UI/HP.png" id="3_7i7fj"]
+[ext_resource type="Texture2D" uid="uid://bju43nffmex5" path="res://old/UI/ATK.png" id="4_am7sw"]
+[ext_resource type="Texture2D" uid="uid://cp7oapq7yws3d" path="res://old/items/GOLD.png" id="5_ixkb2"]
+[ext_resource type="Texture2D" uid="uid://dt2tgyxnqqaf5" path="res://old/UI/EXP.png" id="6_mms7u"]
+[ext_resource type="Texture2D" uid="uid://behu3vx6cum7r" path="res://old/UI/WAVE.png" id="7_281ki"]
+[ext_resource type="Texture2D" uid="uid://bs88mpk2abi1r" path="res://old/UI/ENEMY.png" id="8_w37wn"]
+[ext_resource type="Texture2D" uid="uid://bjmd1s2hs3v8s" path="res://old/UI/ESC.png" id="9_rbci0"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ixkb2"]
 texture = ExtResource("2_7i7fj")
@@ -31,7 +31,7 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_ixkb2")
 [node name="HP" type="Sprite2D" parent="." unique_id=704063407]
 position = Vector2(327, -62.999992)
 scale = Vector2(1.0179645, 0.82226586)
-texture = ExtResource("3_rbci0")
+texture = ExtResource("3_7i7fj")
 
 [node name="HP_Label" type="Label" parent="." unique_id=1879419446]
 offset_left = 366.0
@@ -85,6 +85,7 @@ scale = Vector2(1.056034, 0.8598606)
 texture = ExtResource("6_mms7u")
 
 [node name="Exp_Label" type="Label" parent="." unique_id=574631357]
+unique_name_in_owner = true
 offset_left = 357.0
 offset_top = -5.0
 offset_right = 528.0
@@ -165,7 +166,7 @@ size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxTexture_ixkb2")
 
 [node name="Minutes" type="Label" parent="." unique_id=1230506034]
-offset_left = 287.99997
+offset_left = 287.0
 offset_top = -164.0
 offset_right = 376.99997
 offset_bottom = -105.0
